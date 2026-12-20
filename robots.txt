@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mattylll.github.io/cmbhol-2026-q4-03-holiday-let-mortgage-calculator/sitemap.xml
